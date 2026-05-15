@@ -1,0 +1,63 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="mega168-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-104,-52" rotation="0" hflip="1" vflip="1" label="atmega168" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="8 MHz" Program="../main.hex" Auto_Load="true" saveEepr="true" Logic_Symbol="true" Rst_enabled="false" Ext_Osc="false" Wdt_enabled="false" Clk_Out="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="Subcircuit" CircId="LM35_TEMP-47" mainComp="false" Show_id="true" Show_Val="false" Pos="168,12" rotation="0" hflip="1" vflip="1" label="LM35_TEMP" idLabPos="10.9672,33.2332" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Subcircuit" CircId="5V-49" mainComp="false" Show_id="true" Show_Val="false" Pos="128,12" rotation="-90" hflip="1" vflip="1" label="5V" idLabPos="23.6305,-2.67393" labelrot="90" valLabPos="-16,20" valLabRot="0">
+<mainCompProps MainCompId="Rail-25" Voltage="5 V" />
+
+<mainCompProps MainCompId="Ellipse-34" H_size="6 Pixels" V_size="6 Pixels" Border="1 Pixels" Z_Value="2" Color="#ff0060" Opacity="1" />
+</item>
+
+<item itemtype="Rail" CircId="Rail-71" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-156,36" rotation="360" hflip="1" vflip="1" label="Rail-71" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Capacitor" CircId="Capacitor-72" mainComp="false" ShowProp="Capacitance" Show_id="false" Show_Val="true" Pos="-180,36" rotation="90" hflip="1" vflip="1" label="Capacitor-72" idLabPos="-16,-24" labelrot="0" valLabPos="-13.824,33.744" valLabRot="270" Capacitance="150 nF" Resistance="1 µΩ" InitVolt="0 V" ReaStep="0 ns" />
+
+<item itemtype="Ground" CircId="Ground-73" mainComp="false" Show_id="false" Show_Val="false" Pos="-180,76" rotation="0" hflip="1" vflip="1" label="Ground-73" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Subcircuit" CircId="L298P-76" mainComp="false" Show_id="true" Show_Val="false" Pos="12,-160" rotation="0" hflip="1" vflip="1" label="L298P-H-Bridge" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1e+09 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" Logic_Symbol="true" />
+
+<item itemtype="DcMotor" CircId="DcMotor-77" mainComp="false" Show_id="true" Show_Val="false" Pos="184,-152" rotation="90" hflip="1" vflip="1" label="DcMotor" idLabPos="-59.1167,24.024" labelrot="-90" valLabPos="-14,36" valLabRot="0" RPM_Nominal="60 _RPM" Volt_Nominal="5 V" Resistance="100 Ω" />
+
+<item itemtype="Ground" CircId="Ground-83" mainComp="false" Show_id="false" Show_Val="false" Pos="68,-72" rotation="0" hflip="1" vflip="1" label="Ground-83" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-86" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="68,-128" rotation="90" hflip="1" vflip="1" label="Rail-86" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Rail" CircId="Rail-87" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-16,-128" rotation="90" hflip="1" vflip="1" label="Rail-87" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-90" mainComp="false" Show_id="false" Show_Val="false" Pos="136,12" rotation="0" hflip="1" vflip="1" label="Ground-90" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Push" CircId="Push-99" mainComp="false" Show_id="false" Show_Val="false" Pos="88,-4" rotation="0" hflip="1" vflip="1" label="Push-99" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" Poles="1" />
+
+<item itemtype="Ground" CircId="Ground-105" mainComp="false" Show_id="false" Show_Val="false" Pos="136,80" rotation="0" hflip="1" vflip="1" label="Ground-105" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Connector" uid="Connector-64" startpinid="Rail-71-outnod" endpinid="mega168-1-PORTV0" pointList="-140,36,-112,36" />
+
+<item itemtype="Connector" uid="Connector-65" startpinid="Capacitor-72-lPin" endpinid="mega168-1-PORTV1" pointList="-180,20,-112,20,-112,28" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="Ground-73-Gnd" endpinid="Capacitor-72-rPin" pointList="-180,60,-180,52" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="L298P-76-OUT1" endpinid="DcMotor-77-lPin" pointList="52,-152,140,-152,140,-192,184,-192" />
+
+<item itemtype="Connector" uid="Connector-87" startpinid="Ground-83-Gnd" endpinid="L298P-76-SenA" pointList="68,-88,68,-104,52,-104" />
+
+<item itemtype="Connector" uid="Connector-88" startpinid="L298P-76-Vs" endpinid="Rail-86-outnod" pointList="52,-112,68,-112" />
+
+<item itemtype="Connector" uid="Connector-89" startpinid="Rail-87-outnod" endpinid="L298P-76-EnA" pointList="-16,-112,4,-112" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Ground-90-Gnd" endpinid="Push-99-switch0pinN" pointList="136,-4,104,-4" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Push-99-pinP0" endpinid="mega168-1-PORTB5" pointList="72,-4,-56,-4" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Ground-105-Gnd" endpinid="LM35_TEMP-47-G" pointList="136,64,136,40,160,40" />
+
+<item itemtype="Connector" uid="Connector-122" startpinid="mega168-1-PORTC0" endpinid="LM35_TEMP-47-Out" pointList="-56,28,160,28" />
+
+<item itemtype="Connector" uid="Connector-41" startpinid="5V-49-VCC" endpinid="LM35_TEMP-47-V" pointList="136,16,160,16" />
+
+<item itemtype="Connector" uid="Connector-71" startpinid="DcMotor-77-rPin" endpinid="L298P-76-OUT2" pointList="184,-112,184,-108,140,-108,140,-144,52,-144" />
+
+<item itemtype="Connector" uid="Connector-121" startpinid="mega168-1-PORTB2" endpinid="L298P-76-IN1" pointList="-56,-28,-56,-152,4,-152" />
+
+</circuit>
